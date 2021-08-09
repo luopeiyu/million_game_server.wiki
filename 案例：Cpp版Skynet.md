@@ -3,5 +3,5 @@
 
 作者之前写过一篇文章[《如果这篇文章说不清epoll的本质，那就过来掐死我吧！》](https://zhuanlan.zhihu.com/p/63179839)介绍epoll的原理，从网卡接收数据的流程讲起，串联起CPU中断、操作系统进程调度等知识；再一步步分析阻塞接收数据、select到epoll的进化过程。书中也会有“阻塞程序为什么不占用CPU”“多进程为什么能提高性能”的探讨，更有一个小节“半小时搞懂Epoll用法”，希望对读者了解系统底层有所帮助。
 
-
+![程序内存示意图](https://github.com/luopeiyu/million_game_server/blob/master/web/sunnet1.jpg)
 
