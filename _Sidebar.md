@@ -4,9 +4,9 @@
 
 [2、服务端成长路线](https://github.com/luopeiyu/million_game_server/wiki/%E6%9C%8D%E5%8A%A1%E7%AB%AF%E6%88%90%E9%95%BF%E8%B7%AF%E7%BA%BF)  
 
-[3、案例：球球大作战](https://github.com/luopeiyu/million_game_server/wiki/%E6%9C%8D%E5%8A%A1%E7%AB%AF%E6%88%90%E9%95%BF%E8%B7%AF%E7%BA%BF)
+[3、案例：球球大作战](https://github.com/luopeiyu/million_game_server/wiki/%E6%A1%88%E4%BE%8B%EF%BC%9A%E7%90%83%E7%90%83%E5%A4%A7%E4%BD%9C%E6%88%98)
 
-[4、案例：C++版Skynet](https://github.com/luopeiyu/million_game_server/wiki/%E6%9C%8D%E5%8A%A1%E7%AB%AF%E6%88%90%E9%95%BF%E8%B7%AF%E7%BA%BF)
+[4、案例：C++版Skynet](https://github.com/luopeiyu/million_game_server/wiki/%E6%A1%88%E4%BE%8B%EF%BC%9ACpp%E7%89%88Skynet)
 
 [5、作者是谁](https://github.com/luopeiyu/million_game_server/wiki/%E4%BD%9C%E8%80%85%E6%98%AF%E8%B0%81)
 
