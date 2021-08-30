@@ -1,12 +1,10 @@
 # 《百万在线：大型游戏服务端开发》
 C++与Lua方向游戏服务端开发的入门书籍，内容涵盖Skynet引擎、C++底层开发、服务端架构设计等多个方面，全景展现网络游戏核心技术。  
 
-  
-![](https://github.com/luopeiyu/million_game_server/blob/master/web/gg1.jpg)
-
+![百万在线](https://github.com/luopeiyu/million_game_server/blob/master/web/zcover_big.jpg)    
 
 ## 为什么写这本书  
-![百万在线](https://github.com/luopeiyu/million_game_server/blob/master/web/zcover_big.jpg)     
+ 
 经常能听说有人自学技术做出单机游戏，却很少听说有人自己做了个网络游戏。
    
 游戏服务端既要支撑数以万计的在线玩家，又要有合理的架构来适应快速变更的策划需求，学习难度较高，全面掌握需要多年时间。    
